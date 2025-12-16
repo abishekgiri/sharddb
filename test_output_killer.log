@@ -1,0 +1,4 @@
+# command-line-arguments
+found packages main (snapshot_install_test.go) and jepsen (control.go) in /Users/abishekkumargiri/Desktop/software engineer project/sharddb/tests/jepsen-lite
+FAIL	command-line-arguments [setup failed]
+FAIL

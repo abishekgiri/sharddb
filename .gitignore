@@ -1,0 +1,37 @@
+# Binaries
+node
+shard-node
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Raft state files
+raft_*.json
+
+# WAL files
+*.wal
+
+# Test output logs
+test_output_*.log
+
+# History files
+history.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

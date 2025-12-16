@@ -1,0 +1,6 @@
+# command-line-arguments [command-line-arguments.test]
+tests/jepsen-lite/snapshot_install_test.go:30:13: undefined: NewClient
+tests/jepsen-lite/snapshot_install_test.go:60:9: undefined: Workload
+tests/jepsen-lite/snapshot_install_test.go:107:8: undefined: Workload
+FAIL	command-line-arguments [build failed]
+FAIL

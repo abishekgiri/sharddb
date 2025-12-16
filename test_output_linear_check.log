@@ -1,0 +1,854 @@
+=== RUN   TestChaosBank
+    control.go:120: [Control] Started Node 127.0.0.1:53036 (Shard 0)
+    control.go:120: [Control] Started Node 127.0.0.1:53037 (Shard 0)
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+    chaos_test.go:44: Initializing 10 accounts with 100 each...
+2025/12/15 20:37:46 [127.0.0.1:53037] Starting election for term 1
+2025/12/15 20:37:46 [127.0.0.1:53037] Become Leader term 1
+2025/12/15 20:37:47 [127.0.0.1:53037] Starting election for term 2
+2025/12/15 20:37:47 [127.0.0.1:53037] Become Leader term 2
+2025/12/15 20:37:48 [127.0.0.1:53037] Starting election for term 3
+2025/12/15 20:37:48 [127.0.0.1:53037] Become Leader term 3
+2025/12/15 20:37:49 [127.0.0.1:53037] Starting election for term 4
+2025/12/15 20:37:49 [127.0.0.1:53037] Become Leader term 4
+2025/12/15 20:37:51 [127.0.0.1:53037] Starting election for term 5
+2025/12/15 20:37:51 [127.0.0.1:53037] Become Leader term 5
+2025/12/15 20:37:52 [127.0.0.1:53037] Starting election for term 6
+2025/12/15 20:37:52 [127.0.0.1:53037] Become Leader term 6
+    chaos_test.go:94: Test Seed: 1765849073176844000
+    chaos_test.go:110: Running Chaos Test for 10s...
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53036
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53036
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53036
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53036
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53036
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177593000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177532000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177478000-1
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Node] Waiting for index 12
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177532000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177478000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177593000-1
+2025/12/15 20:37:53 [Node] Waiting for index 13
+2025/12/15 20:37:53 [Node] Waiting for index 14
+2025/12/15 20:37:53 [Node] Waiting for index 15
+2025/12/15 20:37:53 [Node] Waiting for index 16
+2025/12/15 20:37:53 [Node] Index 12 applied
+2025/12/15 20:37:53 [Node] Index 15 applied
+2025/12/15 20:37:53 [Node] Index 14 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 16 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 13 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Tx tx-1765849073177532000-1] Aborting. Reasons: [Shard 0: Key acc-1 locked by tx-1765849073177446000-1]
+2025/12/15 20:37:53 [Tx tx-1765849073177478000-1] Aborting. Reasons: [Shard 0: Key acc-0 locked by tx-1765849073177492000-1]
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Tx tx-1765849073177593000-1] Aborting. Reasons: [Shard 0: Key acc-1 locked by tx-1765849073177446000-1]
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] Waiting for index 17
+2025/12/15 20:37:53 [Node] Waiting for index 18
+2025/12/15 20:37:53 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+2025/12/15 20:37:53 [Node] Index 18 applied
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 17 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Node] Waiting for index 22
+2025/12/15 20:37:53 [Node] Waiting for index 23
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073514480000-2
+2025/12/15 20:37:53 [Node] Waiting for index 24
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073539808000-2
+2025/12/15 20:37:53 [Node] Waiting for index 25
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073568489000-2
+2025/12/15 20:37:53 [Node] Waiting for index 26
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:37:53 [Node] Index 23 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 22 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 24 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 25 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 26 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Tx tx-1765849073539808000-2] Aborting. Reasons: [Shard 0: Key acc-0 locked by tx-1765849073177492000-1]
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Coordinator] Sending Decision Commit to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] Waiting for index 27
+2025/12/15 20:37:53 [Coordinator] Sending Decision Commit to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] Waiting for index 28
+2025/12/15 20:37:53 [Node] Index 28 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 27 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:37:53 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Node] Waiting for index 32
+2025/12/15 20:37:53 [Node] Waiting for index 33
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073820838000-3
+2025/12/15 20:37:53 [Node] Waiting for index 34
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] Index 33 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Node] Index 34 applied
+2025/12/15 20:37:53 [Node] Index 32 applied
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:37:53 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:37:53 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:37:53 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:37:53 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:53 [Tx tx-1765849073820838000-3] Aborting. Reasons: [Shard 0: Key acc-2 locked by tx-1765849073177492000-1]
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:53 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] Waiting for index 37
+2025/12/15 20:37:53 [Node] Waiting for index 38
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073929644000-3
+2025/12/15 20:37:53 [Node] Waiting for index 40
+2025/12/15 20:37:53 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:53 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:53 [Node] SubmitTxPrepare TxID tx-1765849073929657000-3
+2025/12/15 20:37:53 [Node] Waiting for index 41
+2025/12/15 20:37:54 [Node] Index 38 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Node] Index 37 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:37:54 [Node] Index 40 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Node] Index 41 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Tx tx-1765849073929644000-3] Aborting. Reasons: [Shard 0: Key acc-1 locked by tx-1765849073177446000-1]
+2025/12/15 20:37:54 [Tx tx-1765849073929657000-3] Aborting. Reasons: [Shard 0: Key acc-2 locked by tx-1765849073177492000-1]
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:54 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] Waiting for index 42
+2025/12/15 20:37:54 [Node] Waiting for index 43
+2025/12/15 20:37:54 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849074117404000-4
+2025/12/15 20:37:54 [Node] Waiting for index 46
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:37:54 [Node] Index 43 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:37:54 [Node] Index 46 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Node] Index 42 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Tx tx-1765849074117404000-4] Aborting. Reasons: [Shard 0: Key acc-1 locked by tx-1765849073177446000-1]
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:54 [Node] Waiting for index 47
+2025/12/15 20:37:54 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] Waiting for index 48
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53038...
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+2025/12/15 20:37:54 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849074258217000-4
+2025/12/15 20:37:54 [Node] Waiting for index 50
+2025/12/15 20:37:54 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849074268952000-4
+2025/12/15 20:37:54 [Node] Waiting for index 51
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:37:54 [Node] Index 48 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:37:54 [Store] Abort(TxID=tx-1765849074117404000-4) OK
+2025/12/15 20:37:54 [Node] Index 47 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Node] Index 50 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Node] Index 51 applied
+2025/12/15 20:37:54 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:54 [Tx tx-1765849074258217000-4] Aborting. Reasons: [Shard 0: Key acc-0 locked by tx-1765849073177492000-1]
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849073177446000-1
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849073177492000-1
+2025/12/15 20:37:54 [Node] Waiting for index 52
+2025/12/15 20:37:54 [Coordinator] Sending Decision Commit to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] Waiting for index 53
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53037...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53037
+2025/12/15 20:37:54 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:54 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:54 [Node] SubmitTxPrepare TxID tx-1765849074460050000-5
+2025/12/15 20:37:54 [Node] Waiting for index 56
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53037...
+    control.go:120: [Control] Started Node 127.0.0.1:53037 (Shard 0)
+2025/12/15 20:37:55 [127.0.0.1:53038] Starting election for term 7
+2025/12/15 20:37:55 [127.0.0.1:53036] Starting election for term 8
+2025/12/15 20:37:55 [127.0.0.1:53036] Become Leader term 8
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:37:55 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:37:55 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:37:55 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:37:55 [127.0.0.1:53038] Starting election for term 7
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53036...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53036
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53036...
+    control.go:120: [Control] Started Node 127.0.0.1:53036 (Shard 0)
+2025/12/15 20:37:57 [127.0.0.1:53038] Starting election for term 9
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53038...
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+2025/12/15 20:37:57 [127.0.0.1:53037] Starting election for term 10
+2025/12/15 20:37:57 [127.0.0.1:53037] Become Leader term 10
+2025/12/15 20:37:57 [127.0.0.1:53038] Starting election for term 9
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53037...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53037
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53037...
+    control.go:120: [Control] Started Node 127.0.0.1:53037 (Shard 0)
+2025/12/15 20:37:59 [127.0.0.1:53036] Starting election for term 11
+2025/12/15 20:37:59 [127.0.0.1:53036] Become Leader term 11
+2025/12/15 20:37:59 [127.0.0.1:53038] Starting election for term 11
+2025/12/15 20:37:59 [127.0.0.1:53038] Become Leader term 11
+2025/12/15 20:37:59 [Node] Index 52 timeout
+2025/12/15 20:37:59 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:59 [Tx tx-1765849073177446000-1] Aborting. Reasons: [Shard 0: Timeout]
+2025/12/15 20:37:59 [Node] Index 53 timeout
+2025/12/15 20:37:59 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:59 [Tx tx-1765849073177492000-1] Aborting. Reasons: [Shard 0: Timeout]
+2025/12/15 20:37:59 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:59 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:59 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:59 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53037...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53037
+2025/12/15 20:37:59 [Node] Index 56 timeout
+2025/12/15 20:37:59 [Node] SubmitTxPrepare Done
+2025/12/15 20:37:59 [Tx tx-1765849074460050000-5] Aborting. Reasons: [Shard 0: Timeout]
+2025/12/15 20:37:59 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:59 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:59 [Node] SubmitTxPrepare TxID tx-1765849079465539000-5
+2025/12/15 20:37:59 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:37:59 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:59 [Node] Waiting for index 59
+2025/12/15 20:37:59 [Coordinator] Sending Prepare to Shard 0
+2025/12/15 20:37:59 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:37:59 [Node] SubmitTxPrepare TxID tx-1765849079467517000-5
+2025/12/15 20:37:59 [Node] Waiting for index 61
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53037...
+    control.go:120: [Control] Started Node 127.0.0.1:53037 (Shard 0)
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+2025/12/15 20:38:00 [127.0.0.1:53036] Starting election for term 12
+2025/12/15 20:38:00 [127.0.0.1:53036] Become Leader term 12
+2025/12/15 20:38:00 [127.0.0.1:53038] Starting election for term 12
+2025/12/15 20:38:00 [127.0.0.1:53038] Become Leader term 12
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53038...
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+2025/12/15 20:38:01 [127.0.0.1:53037] Starting election for term 7
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53037...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53037
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53037...
+    control.go:120: [Control] Started Node 127.0.0.1:53037 (Shard 0)
+2025/12/15 20:38:02 [127.0.0.1:53036] Starting election for term 13
+2025/12/15 20:38:02 [127.0.0.1:53036] Become Leader term 13
+2025/12/15 20:38:02 [127.0.0.1:53038] Starting election for term 13
+2025/12/15 20:38:02 [127.0.0.1:53038] Starting election for term 13
+2025/12/15 20:38:02 [127.0.0.1:53038] Become Leader term 13
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53036...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53036
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53036...
+    control.go:120: [Control] Started Node 127.0.0.1:53036 (Shard 0)
+2025/12/15 20:38:03 [127.0.0.1:53038] Starting election for term 14
+2025/12/15 20:38:03 [127.0.0.1:53038] Become Leader term 14
+2025/12/15 20:38:03 [127.0.0.1:53038] Starting election for term 14
+2025/12/15 20:38:03 [127.0.0.1:53038] Become Leader term 14
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53036...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53036
+2025/12/15 20:38:04 [127.0.0.1:53038] Starting election for term 14
+2025/12/15 20:38:04 [Node] Index 59 timeout
+2025/12/15 20:38:04 [Node] SubmitTxPrepare Done
+2025/12/15 20:38:04 [Tx tx-1765849079465539000-5] Aborting. Reasons: [Shard 0: Timeout]
+2025/12/15 20:38:04 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:38:04 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+2025/12/15 20:38:04 [Node] Index 61 timeout
+2025/12/15 20:38:04 [Node] SubmitTxPrepare Done
+2025/12/15 20:38:04 [Tx tx-1765849079467517000-5] Aborting. Reasons: [Shard 0: Timeout]
+2025/12/15 20:38:04 [Coordinator] Sending Decision Abort to Shard 0
+2025/12/15 20:38:04 [Coordinator Debug] Shard 0 Dialing 127.0.0.1:53037
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53036...
+    control.go:120: [Control] Started Node 127.0.0.1:53036 (Shard 0)
+2025/12/15 20:38:04 [127.0.0.1:53037] Starting election for term 14
+2025/12/15 20:38:04 [127.0.0.1:53038] Starting election for term 15
+2025/12/15 20:38:04 [127.0.0.1:53038] Become Leader term 15
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53038...
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+2025/12/15 20:38:05 [127.0.0.1:53038] Starting election for term 15
+2025/12/15 20:38:05 [127.0.0.1:53038] Become Leader term 15
+2025/12/15 20:38:05 [127.0.0.1:53038] Starting election for term 15
+2025/12/15 20:38:05 [127.0.0.1:53038] Become Leader term 15
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53036...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53036
+2025/12/15 20:38:06 [127.0.0.1:53037] Starting election for term 15
+2025/12/15 20:38:06 [127.0.0.1:53036] Starting election for term 16
+2025/12/15 20:38:06 [127.0.0.1:53036] Become Leader term 16
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53036...
+    control.go:120: [Control] Started Node 127.0.0.1:53036 (Shard 0)
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+2025/12/15 20:38:06 [127.0.0.1:53038] Starting election for term 16
+2025/12/15 20:38:06 [127.0.0.1:53038] Become Leader term 16
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53038...
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+2025/12/15 20:38:07 [127.0.0.1:53037] Starting election for term 16
+2025/12/15 20:38:07 [127.0.0.1:53037] Become Leader term 16
+2025/12/15 20:38:07 [127.0.0.1:53036] Starting election for term 17
+2025/12/15 20:38:07 [127.0.0.1:53036] Become Leader term 17
+2025/12/15 20:38:07 [127.0.0.1:53038] Starting election for term 17
+2025/12/15 20:38:07 [127.0.0.1:53038] Become Leader term 17
+2025/12/15 20:38:07 [127.0.0.1:53038] Starting election for term 17
+2025/12/15 20:38:07 [127.0.0.1:53038] Become Leader term 17
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+    nemesis.go:65: [Nemesis] Reviving 127.0.0.1:53038...
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+2025/12/15 20:38:08 [127.0.0.1:53038] Starting election for term 17
+2025/12/15 20:38:08 [127.0.0.1:53036] Starting election for term 18
+2025/12/15 20:38:08 [127.0.0.1:53036] Become Leader term 18
+2025/12/15 20:38:09 [127.0.0.1:53037] Starting election for term 18
+2025/12/15 20:38:09 [127.0.0.1:53037] Become Leader term 18
+2025/12/15 20:38:09 [127.0.0.1:53036] Starting election for term 18
+2025/12/15 20:38:09 [127.0.0.1:53036] Become Leader term 18
+    nemesis.go:53: [Nemesis] Killing 127.0.0.1:53038...
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+2025/12/15 20:38:09 [127.0.0.1:53038] Starting election for term 18
+2025/12/15 20:38:09 [127.0.0.1:53038] Become Leader term 18
+    control.go:120: [Control] Started Node 127.0.0.1:53038 (Shard 0)
+    chaos_test.go:117: Stabilizing Cluster...
+2025/12/15 20:38:10 [127.0.0.1:53036] Starting election for term 19
+2025/12/15 20:38:10 [127.0.0.1:53036] Become Leader term 19
+2025/12/15 20:38:10 [127.0.0.1:53038] Starting election for term 19
+2025/12/15 20:38:10 [127.0.0.1:53038] Starting election for term 19
+2025/12/15 20:38:10 [127.0.0.1:53038] Become Leader term 19
+2025/12/15 20:38:11 [127.0.0.1:53038] Starting election for term 19
+2025/12/15 20:38:11 [127.0.0.1:53036] Starting election for term 20
+2025/12/15 20:38:11 [127.0.0.1:53036] Become Leader term 20
+2025/12/15 20:38:11 [127.0.0.1:53038] Starting election for term 20
+2025/12/15 20:38:11 [127.0.0.1:53038] Starting election for term 20
+2025/12/15 20:38:11 [127.0.0.1:53038] Become Leader term 20
+2025/12/15 20:38:11 [127.0.0.1:53038] Starting election for term 19
+2025/12/15 20:38:11 [127.0.0.1:53037] Starting election for term 20
+2025/12/15 20:38:11 [127.0.0.1:53037] Become Leader term 20
+2025/12/15 20:38:12 [127.0.0.1:53038] Starting election for term 20
+2025/12/15 20:38:12 [127.0.0.1:53038] Become Leader term 20
+2025/12/15 20:38:13 [127.0.0.1:53036] Starting election for term 21
+2025/12/15 20:38:13 [127.0.0.1:53036] Become Leader term 21
+2025/12/15 20:38:13 [127.0.0.1:53038] Starting election for term 20
+2025/12/15 20:38:13 [127.0.0.1:53038] Starting election for term 21
+2025/12/15 20:38:13 [127.0.0.1:53038] Become Leader term 21
+2025/12/15 20:38:13 [127.0.0.1:53038] Starting election for term 21
+2025/12/15 20:38:14 [127.0.0.1:53038] Starting election for term 22
+2025/12/15 20:38:14 [127.0.0.1:53038] Become Leader term 22
+2025/12/15 20:38:14 [127.0.0.1:53037] Starting election for term 22
+2025/12/15 20:38:14 [127.0.0.1:53037] Become Leader term 22
+2025/12/15 20:38:14 [127.0.0.1:53038] Starting election for term 22
+2025/12/15 20:38:14 [127.0.0.1:53038] Become Leader term 22
+2025/12/15 20:38:14 [127.0.0.1:53038] Starting election for term 22
+2025/12/15 20:38:14 [127.0.0.1:53038] Become Leader term 22
+2025/12/15 20:38:15 [127.0.0.1:53038] Starting election for term 22
+2025/12/15 20:38:16 [127.0.0.1:53038] Starting election for term 22
+2025/12/15 20:38:16 [127.0.0.1:53038] Become Leader term 22
+2025/12/15 20:38:16 [127.0.0.1:53036] Starting election for term 23
+2025/12/15 20:38:16 [127.0.0.1:53036] Become Leader term 23
+2025/12/15 20:38:16 [127.0.0.1:53037] Starting election for term 23
+2025/12/15 20:38:16 [127.0.0.1:53037] Become Leader term 23
+2025/12/15 20:38:16 [127.0.0.1:53038] Starting election for term 23
+2025/12/15 20:38:16 [127.0.0.1:53038] Become Leader term 23
+2025/12/15 20:38:17 [127.0.0.1:53038] Starting election for term 23
+2025/12/15 20:38:17 [127.0.0.1:53036] Starting election for term 24
+2025/12/15 20:38:17 [127.0.0.1:53036] Become Leader term 24
+2025/12/15 20:38:17 [127.0.0.1:53036] Starting election for term 23
+2025/12/15 20:38:17 [127.0.0.1:53038] Starting election for term 24
+2025/12/15 20:38:17 [127.0.0.1:53038] Become Leader term 24
+2025/12/15 20:38:17 [127.0.0.1:53037] Starting election for term 24
+2025/12/15 20:38:17 [127.0.0.1:53037] Become Leader term 24
+2025/12/15 20:38:18 [127.0.0.1:53038] Starting election for term 24
+2025/12/15 20:38:18 [127.0.0.1:53038] Become Leader term 24
+2025/12/15 20:38:18 [127.0.0.1:53038] Starting election for term 24
+2025/12/15 20:38:18 [127.0.0.1:53036] Starting election for term 25
+2025/12/15 20:38:18 [127.0.0.1:53036] Become Leader term 25
+2025/12/15 20:38:18 [127.0.0.1:53038] Starting election for term 24
+2025/12/15 20:38:19 [127.0.0.1:53037] Starting election for term 25
+2025/12/15 20:38:19 [127.0.0.1:53037] Become Leader term 25
+2025/12/15 20:38:19 [127.0.0.1:53038] Starting election for term 25
+2025/12/15 20:38:19 [127.0.0.1:53038] Become Leader term 25
+2025/12/15 20:38:20 [127.0.0.1:53038] Starting election for term 26
+2025/12/15 20:38:20 [127.0.0.1:53038] Become Leader term 26
+2025/12/15 20:38:20 [127.0.0.1:53038] Starting election for term 25
+2025/12/15 20:38:20 [127.0.0.1:53038] Starting election for term 26
+2025/12/15 20:38:20 [127.0.0.1:53038] Become Leader term 26
+2025/12/15 20:38:21 [127.0.0.1:53037] Starting election for term 26
+2025/12/15 20:38:21 [127.0.0.1:53037] Become Leader term 26
+2025/12/15 20:38:21 [127.0.0.1:53036] Starting election for term 27
+2025/12/15 20:38:21 [127.0.0.1:53036] Become Leader term 27
+2025/12/15 20:38:21 [127.0.0.1:53038] Starting election for term 26
+2025/12/15 20:38:21 [127.0.0.1:53038] Become Leader term 26
+2025/12/15 20:38:21 [127.0.0.1:53038] Starting election for term 27
+2025/12/15 20:38:22 [127.0.0.1:53038] Starting election for term 28
+2025/12/15 20:38:22 [127.0.0.1:53038] Become Leader term 28
+2025/12/15 20:38:22 [127.0.0.1:53038] Starting election for term 28
+2025/12/15 20:38:22 [127.0.0.1:53038] Become Leader term 28
+2025/12/15 20:38:22 [127.0.0.1:53038] Starting election for term 27
+2025/12/15 20:38:22 [127.0.0.1:53038] Starting election for term 27
+2025/12/15 20:38:22 [127.0.0.1:53038] Become Leader term 27
+2025/12/15 20:38:22 [127.0.0.1:53037] Starting election for term 28
+2025/12/15 20:38:22 [127.0.0.1:53037] Become Leader term 28
+2025/12/15 20:38:22 [127.0.0.1:53038] Starting election for term 28
+2025/12/15 20:38:23 [127.0.0.1:53038] Starting election for term 28
+2025/12/15 20:38:23 [127.0.0.1:53038] Become Leader term 28
+2025/12/15 20:38:23 [127.0.0.1:53038] Starting election for term 29
+2025/12/15 20:38:23 [127.0.0.1:53038] Become Leader term 29
+2025/12/15 20:38:23 [127.0.0.1:53036] Starting election for term 29
+2025/12/15 20:38:23 [127.0.0.1:53036] Become Leader term 29
+2025/12/15 20:38:23 [127.0.0.1:53037] Starting election for term 29
+2025/12/15 20:38:23 [127.0.0.1:53037] Become Leader term 29
+2025/12/15 20:38:24 [127.0.0.1:53038] Starting election for term 29
+2025/12/15 20:38:24 [127.0.0.1:53038] Starting election for term 28
+2025/12/15 20:38:24 [127.0.0.1:53038] Become Leader term 28
+    workload.go:249: [Checker] Verifying Sum Invariant (Total 1000)...
+    workload.go:305: Attempt 0: Failed to read account acc-0 (LastNetErr: <nil>, LastReplyErr: NotLeader)
+2025/12/15 20:38:25 [127.0.0.1:53038] Starting election for term 30
+2025/12/15 20:38:25 [127.0.0.1:53038] Become Leader term 30
+2025/12/15 20:38:25 [127.0.0.1:53036] Starting election for term 30
+2025/12/15 20:38:25 [127.0.0.1:53036] Become Leader term 30
+2025/12/15 20:38:25 [127.0.0.1:53037] Starting election for term 30
+2025/12/15 20:38:25 [127.0.0.1:53037] Become Leader term 30
+2025/12/15 20:38:25 [127.0.0.1:53038] Starting election for term 30
+2025/12/15 20:38:25 [127.0.0.1:53038] Starting election for term 29
+2025/12/15 20:38:25 [127.0.0.1:53038] Become Leader term 29
+2025/12/15 20:38:26 [127.0.0.1:53036] Starting election for term 31
+2025/12/15 20:38:26 [127.0.0.1:53036] Become Leader term 31
+2025/12/15 20:38:26 [127.0.0.1:53038] Starting election for term 31
+2025/12/15 20:38:26 [127.0.0.1:53038] Become Leader term 31
+2025/12/15 20:38:26 [127.0.0.1:53037] Starting election for term 31
+2025/12/15 20:38:26 [127.0.0.1:53037] Become Leader term 31
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:38:26 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:38:26 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849074117404000-4) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:38:26 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:38:26 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177478000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177532000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073177593000-1) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849074117404000-4) OK
+2025/12/15 20:38:26 [Store] Commit(TxID=tx-1765849073514480000-2) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073539808000-2) OK
+2025/12/15 20:38:26 [Store] Commit(TxID=tx-1765849073568489000-2) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073820838000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073929644000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849073929657000-3) OK
+2025/12/15 20:38:26 [Store] Abort(TxID=tx-1765849074117404000-4) OK
+2025/12/15 20:38:26 [127.0.0.1:53038] Starting election for term 31
+2025/12/15 20:38:27 [127.0.0.1:53038] Starting election for term 31
+2025/12/15 20:38:27 [127.0.0.1:53038] Starting election for term 30
+2025/12/15 20:38:27 [127.0.0.1:53038] Become Leader term 30
+2025/12/15 20:38:27 [127.0.0.1:53038] Starting election for term 32
+2025/12/15 20:38:27 [127.0.0.1:53038] Become Leader term 32
+2025/12/15 20:38:27 [127.0.0.1:53037] Starting election for term 32
+2025/12/15 20:38:27 [127.0.0.1:53037] Become Leader term 32
+2025/12/15 20:38:28 [127.0.0.1:53038] Starting election for term 32
+2025/12/15 20:38:28 [127.0.0.1:53038] Starting election for term 32
+2025/12/15 20:38:28 [127.0.0.1:53038] Starting election for term 31
+2025/12/15 20:38:28 [127.0.0.1:53038] Become Leader term 31
+2025/12/15 20:38:29 [127.0.0.1:53038] Starting election for term 33
+2025/12/15 20:38:29 [127.0.0.1:53038] Become Leader term 33
+2025/12/15 20:38:29 [127.0.0.1:53038] Starting election for term 33
+2025/12/15 20:38:29 [127.0.0.1:53038] Starting election for term 33
+2025/12/15 20:38:29 [127.0.0.1:53036] Starting election for term 33
+2025/12/15 20:38:29 [127.0.0.1:53036] Become Leader term 33
+2025/12/15 20:38:29 [127.0.0.1:53038] Starting election for term 32
+2025/12/15 20:38:29 [127.0.0.1:53038] Become Leader term 32
+2025/12/15 20:38:30 [127.0.0.1:53038] Starting election for term 34
+2025/12/15 20:38:30 [127.0.0.1:53038] Become Leader term 34
+2025/12/15 20:38:30 [127.0.0.1:53036] Starting election for term 34
+2025/12/15 20:38:30 [127.0.0.1:53037] Starting election for term 34
+2025/12/15 20:38:30 [127.0.0.1:53037] Become Leader term 34
+2025/12/15 20:38:30 [127.0.0.1:53038] Starting election for term 34
+2025/12/15 20:38:31 [127.0.0.1:53038] Starting election for term 34
+2025/12/15 20:38:31 [127.0.0.1:53038] Starting election for term 33
+2025/12/15 20:38:31 [127.0.0.1:53038] Become Leader term 33
+2025/12/15 20:38:31 [127.0.0.1:53036] Starting election for term 35
+2025/12/15 20:38:31 [127.0.0.1:53036] Become Leader term 35
+2025/12/15 20:38:32 [127.0.0.1:53038] Starting election for term 35
+2025/12/15 20:38:32 [127.0.0.1:53038] Starting election for term 36
+2025/12/15 20:38:32 [127.0.0.1:53038] Become Leader term 36
+    workload.go:305: Attempt 1: Failed to read account acc-8 (LastNetErr: <nil>, LastReplyErr: Timeout)
+2025/12/15 20:38:32 [127.0.0.1:53038] Starting election for term 34
+2025/12/15 20:38:32 [127.0.0.1:53038] Become Leader term 34
+2025/12/15 20:38:33 [127.0.0.1:53038] Starting election for term 35
+2025/12/15 20:38:33 [127.0.0.1:53038] Starting election for term 35
+2025/12/15 20:38:33 [127.0.0.1:53037] Starting election for term 36
+2025/12/15 20:38:33 [127.0.0.1:53037] Become Leader term 36
+2025/12/15 20:38:33 [127.0.0.1:53038] Starting election for term 36
+2025/12/15 20:38:33 [127.0.0.1:53038] Starting election for term 36
+2025/12/15 20:38:34 [127.0.0.1:53038] Starting election for term 37
+2025/12/15 20:38:34 [127.0.0.1:53038] Become Leader term 37
+2025/12/15 20:38:34 [127.0.0.1:53038] Starting election for term 35
+2025/12/15 20:38:34 [127.0.0.1:53038] Become Leader term 35
+2025/12/15 20:38:34 [127.0.0.1:53036] Starting election for term 37
+2025/12/15 20:38:34 [127.0.0.1:53036] Become Leader term 37
+2025/12/15 20:38:34 [127.0.0.1:53038] Starting election for term 37
+2025/12/15 20:38:34 [127.0.0.1:53038] Starting election for term 37
+2025/12/15 20:38:35 [127.0.0.1:53038] Starting election for term 38
+2025/12/15 20:38:35 [127.0.0.1:53037] Starting election for term 38
+2025/12/15 20:38:35 [127.0.0.1:53037] Become Leader term 38
+2025/12/15 20:38:35 [127.0.0.1:53038] Starting election for term 36
+2025/12/15 20:38:36 [127.0.0.1:53038] Become Leader term 36
+2025/12/15 20:38:36 [127.0.0.1:53038] Starting election for term 38
+2025/12/15 20:38:36 [127.0.0.1:53037] Starting election for term 39
+2025/12/15 20:38:36 [127.0.0.1:53037] Become Leader term 39
+2025/12/15 20:38:37 [127.0.0.1:53038] Starting election for term 38
+2025/12/15 20:38:37 [127.0.0.1:53036] Starting election for term 39
+2025/12/15 20:38:37 [127.0.0.1:53036] Become Leader term 39
+2025/12/15 20:38:37 [127.0.0.1:53036] Starting election for term 39
+2025/12/15 20:38:37 [127.0.0.1:53036] Become Leader term 39
+2025/12/15 20:38:37 [127.0.0.1:53038] Starting election for term 39
+2025/12/15 20:38:37 [127.0.0.1:53038] Starting election for term 37
+2025/12/15 20:38:37 [127.0.0.1:53038] Become Leader term 37
+2025/12/15 20:38:38 [127.0.0.1:53038] Starting election for term 39
+2025/12/15 20:38:38 [127.0.0.1:53037] Starting election for term 40
+2025/12/15 20:38:38 [127.0.0.1:53037] Become Leader term 40
+2025/12/15 20:38:38 [127.0.0.1:53038] Starting election for term 40
+2025/12/15 20:38:39 [127.0.0.1:53038] Become Leader term 40
+2025/12/15 20:38:39 [127.0.0.1:53038] Starting election for term 38
+2025/12/15 20:38:39 [127.0.0.1:53038] Become Leader term 38
+2025/12/15 20:38:40 [127.0.0.1:53038] Starting election for term 40
+2025/12/15 20:38:40 [127.0.0.1:53037] Starting election for term 41
+2025/12/15 20:38:40 [127.0.0.1:53037] Become Leader term 41
+2025/12/15 20:38:40 [127.0.0.1:53038] Starting election for term 40
+    workload.go:305: Attempt 2: Failed to read account acc-5 (LastNetErr: <nil>, LastReplyErr: Timeout)
+2025/12/15 20:38:40 [127.0.0.1:53038] Starting election for term 41
+2025/12/15 20:38:40 [127.0.0.1:53038] Become Leader term 41
+2025/12/15 20:38:40 [127.0.0.1:53038] Starting election for term 40
+2025/12/15 20:38:40 [127.0.0.1:53036] Starting election for term 41
+2025/12/15 20:38:40 [127.0.0.1:53036] Become Leader term 41
+2025/12/15 20:38:41 [127.0.0.1:53037] Starting election for term 42
+2025/12/15 20:38:41 [127.0.0.1:53037] Become Leader term 42
+2025/12/15 20:38:41 [127.0.0.1:53038] Starting election for term 39
+2025/12/15 20:38:41 [127.0.0.1:53038] Become Leader term 39
+2025/12/15 20:38:41 [127.0.0.1:53038] Starting election for term 41
+2025/12/15 20:38:41 [127.0.0.1:53038] Starting election for term 42
+    workload.go:305: Attempt 3: Failed to read account acc-0 (LastNetErr: <nil>, LastReplyErr: NotLeader)
+2025/12/15 20:38:42 [127.0.0.1:53038] Starting election for term 42
+2025/12/15 20:38:42 [127.0.0.1:53038] Starting election for term 40
+2025/12/15 20:38:42 [127.0.0.1:53038] Become Leader term 40
+2025/12/15 20:38:42 [127.0.0.1:53037] Starting election for term 43
+2025/12/15 20:38:42 [127.0.0.1:53037] Become Leader term 43
+2025/12/15 20:38:43 [127.0.0.1:53037] Starting election for term 43
+2025/12/15 20:38:43 [127.0.0.1:53037] Become Leader term 43
+2025/12/15 20:38:43 [127.0.0.1:53038] Starting election for term 42
+2025/12/15 20:38:43 [127.0.0.1:53036] Starting election for term 43
+2025/12/15 20:38:43 [127.0.0.1:53036] Become Leader term 43
+2025/12/15 20:38:43 [127.0.0.1:53038] Starting election for term 43
+2025/12/15 20:38:43 [127.0.0.1:53038] Starting election for term 43
+2025/12/15 20:38:43 [127.0.0.1:53038] Starting election for term 41
+2025/12/15 20:38:43 [127.0.0.1:53038] Become Leader term 41
+2025/12/15 20:38:44 [127.0.0.1:53038] Starting election for term 42
+2025/12/15 20:38:44 [127.0.0.1:53038] Become Leader term 42
+2025/12/15 20:38:44 [127.0.0.1:53038] Starting election for term 44
+2025/12/15 20:38:45 [127.0.0.1:53038] Starting election for term 44
+2025/12/15 20:38:45 [127.0.0.1:53038] Starting election for term 43
+2025/12/15 20:38:45 [127.0.0.1:53038] Become Leader term 43
+2025/12/15 20:38:46 [127.0.0.1:53038] Starting election for term 45
+2025/12/15 20:38:46 [127.0.0.1:53037] Starting election for term 46
+2025/12/15 20:38:46 [127.0.0.1:53037] Become Leader term 46
+2025/12/15 20:38:46 [127.0.0.1:53038] Starting election for term 45
+2025/12/15 20:38:46 [127.0.0.1:53037] Starting election for term 45
+2025/12/15 20:38:46 [127.0.0.1:53037] Become Leader term 45
+2025/12/15 20:38:46 [127.0.0.1:53038] Starting election for term 44
+2025/12/15 20:38:46 [127.0.0.1:53036] Starting election for term 45
+2025/12/15 20:38:47 [127.0.0.1:53038] Starting election for term 44
+2025/12/15 20:38:47 [127.0.0.1:53038] Become Leader term 44
+2025/12/15 20:38:47 [127.0.0.1:53038] Starting election for term 47
+2025/12/15 20:38:48 [127.0.0.1:53037] Starting election for term 48
+2025/12/15 20:38:48 [127.0.0.1:53037] Become Leader term 48
+2025/12/15 20:38:48 [127.0.0.1:53038] Starting election for term 46
+2025/12/15 20:38:48 [127.0.0.1:53038] Starting election for term 47
+2025/12/15 20:38:48 [127.0.0.1:53036] Starting election for term 47
+2025/12/15 20:38:48 [127.0.0.1:53038] Starting election for term 45
+2025/12/15 20:38:49 [127.0.0.1:53038] Become Leader term 45
+2025/12/15 20:38:49 [127.0.0.1:53036] Starting election for term 48
+2025/12/15 20:38:49 [127.0.0.1:53037] Starting election for term 48
+2025/12/15 20:38:49 [127.0.0.1:53037] Become Leader term 48
+2025/12/15 20:38:49 [127.0.0.1:53038] Starting election for term 49
+2025/12/15 20:38:49 [127.0.0.1:53038] Starting election for term 49
+2025/12/15 20:38:49 [127.0.0.1:53038] Starting election for term 48
+2025/12/15 20:38:49 [127.0.0.1:53036] Starting election for term 49
+    workload.go:305: Attempt 4: Failed to read account acc-3 (LastNetErr: <nil>, LastReplyErr: NotLeader)
+2025/12/15 20:38:50 [127.0.0.1:53037] Starting election for term 50
+2025/12/15 20:38:50 [127.0.0.1:53037] Become Leader term 50
+2025/12/15 20:38:50 [127.0.0.1:53038] Starting election for term 46
+2025/12/15 20:38:50 [127.0.0.1:53038] Become Leader term 46
+2025/12/15 20:38:50 [127.0.0.1:53037] Starting election for term 49
+2025/12/15 20:38:50 [127.0.0.1:53037] Become Leader term 49
+2025/12/15 20:38:50 [127.0.0.1:53036] Starting election for term 50
+2025/12/15 20:38:50 [127.0.0.1:53036] Become Leader term 50
+2025/12/15 20:38:50 [127.0.0.1:53038] Starting election for term 50
+2025/12/15 20:38:51 [127.0.0.1:53037] Starting election for term 50
+2025/12/15 20:38:51 [127.0.0.1:53037] Become Leader term 50
+2025/12/15 20:38:51 [127.0.0.1:53038] Starting election for term 50
+2025/12/15 20:38:52 [127.0.0.1:53038] Starting election for term 47
+2025/12/15 20:38:52 [127.0.0.1:53038] Become Leader term 47
+2025/12/15 20:38:52 [127.0.0.1:53038] Starting election for term 51
+2025/12/15 20:38:52 [127.0.0.1:53037] Starting election for term 51
+2025/12/15 20:38:52 [127.0.0.1:53037] Become Leader term 51
+2025/12/15 20:38:53 [127.0.0.1:53038] Starting election for term 51
+2025/12/15 20:38:53 [127.0.0.1:53038] Starting election for term 51
+2025/12/15 20:38:53 [127.0.0.1:53038] Become Leader term 51
+2025/12/15 20:38:53 [127.0.0.1:53038] Starting election for term 51
+2025/12/15 20:38:53 [127.0.0.1:53036] Starting election for term 52
+2025/12/15 20:38:53 [127.0.0.1:53036] Become Leader term 52
+2025/12/15 20:38:54 [127.0.0.1:53038] Starting election for term 48
+2025/12/15 20:38:54 [127.0.0.1:53038] Become Leader term 48
+2025/12/15 20:38:54 [127.0.0.1:53038] Starting election for term 52
+2025/12/15 20:38:54 [127.0.0.1:53038] Starting election for term 52
+2025/12/15 20:38:55 [127.0.0.1:53038] Starting election for term 53
+2025/12/15 20:38:55 [127.0.0.1:53038] Starting election for term 53
+2025/12/15 20:38:55 [127.0.0.1:53038] Become Leader term 53
+2025/12/15 20:38:55 [127.0.0.1:53037] Starting election for term 53
+2025/12/15 20:38:55 [127.0.0.1:53037] Become Leader term 53
+2025/12/15 20:38:55 [127.0.0.1:53038] Starting election for term 49
+2025/12/15 20:38:55 [127.0.0.1:53038] Become Leader term 49
+2025/12/15 20:38:55 [127.0.0.1:53038] Starting election for term 53
+2025/12/15 20:38:56 [127.0.0.1:53036] Starting election for term 54
+2025/12/15 20:38:56 [127.0.0.1:53036] Become Leader term 54
+2025/12/15 20:38:56 [127.0.0.1:53038] Starting election for term 54
+2025/12/15 20:38:56 [127.0.0.1:53038] Become Leader term 54
+2025/12/15 20:38:56 [127.0.0.1:53038] Starting election for term 50
+2025/12/15 20:38:56 [127.0.0.1:53038] Become Leader term 50
+2025/12/15 20:38:56 [127.0.0.1:53037] Starting election for term 54
+2025/12/15 20:38:56 [127.0.0.1:53037] Become Leader term 54
+2025/12/15 20:38:56 [127.0.0.1:53038] Starting election for term 54
+2025/12/15 20:38:57 [127.0.0.1:53036] Starting election for term 55
+2025/12/15 20:38:57 [127.0.0.1:53036] Become Leader term 55
+2025/12/15 20:38:57 [127.0.0.1:53038] Starting election for term 54
+2025/12/15 20:38:58 [127.0.0.1:53037] Starting election for term 55
+2025/12/15 20:38:58 [127.0.0.1:53037] Become Leader term 55
+2025/12/15 20:38:58 [127.0.0.1:53038] Starting election for term 51
+2025/12/15 20:38:58 [127.0.0.1:53038] Become Leader term 51
+2025/12/15 20:38:58 [127.0.0.1:53036] Starting election for term 56
+2025/12/15 20:38:58 [127.0.0.1:53036] Become Leader term 56
+2025/12/15 20:38:58 [127.0.0.1:53038] Starting election for term 55
+2025/12/15 20:38:59 [127.0.0.1:53036] Starting election for term 56
+2025/12/15 20:38:59 [127.0.0.1:53036] Become Leader term 56
+2025/12/15 20:38:59 [127.0.0.1:53038] Starting election for term 56
+2025/12/15 20:38:59 [127.0.0.1:53038] Starting election for term 56
+2025/12/15 20:38:59 [127.0.0.1:53038] Starting election for term 52
+2025/12/15 20:38:59 [127.0.0.1:53038] Become Leader term 52
+2025/12/15 20:39:00 [127.0.0.1:53036] Starting election for term 57
+2025/12/15 20:39:00 [127.0.0.1:53036] Become Leader term 57
+2025/12/15 20:39:00 [127.0.0.1:53036] Starting election for term 57
+2025/12/15 20:39:00 [127.0.0.1:53037] Starting election for term 57
+2025/12/15 20:39:00 [127.0.0.1:53037] Become Leader term 57
+2025/12/15 20:39:01 [127.0.0.1:53038] Starting election for term 57
+2025/12/15 20:39:01 [127.0.0.1:53036] Starting election for term 58
+2025/12/15 20:39:01 [127.0.0.1:53036] Become Leader term 58
+2025/12/15 20:39:01 [127.0.0.1:53038] Starting election for term 58
+2025/12/15 20:39:01 [127.0.0.1:53038] Starting election for term 53
+2025/12/15 20:39:01 [127.0.0.1:53038] Become Leader term 53
+2025/12/15 20:39:01 [127.0.0.1:53036] Starting election for term 58
+2025/12/15 20:39:01 [127.0.0.1:53036] Become Leader term 58
+    workload.go:305: Attempt 5: Failed to read account acc-3 (LastNetErr: <nil>, LastReplyErr: Timeout)
+2025/12/15 20:39:02 [127.0.0.1:53038] Starting election for term 54
+2025/12/15 20:39:02 [127.0.0.1:53038] Become Leader term 54
+2025/12/15 20:39:02 [127.0.0.1:53037] Starting election for term 58
+2025/12/15 20:39:02 [127.0.0.1:53037] Become Leader term 58
+2025/12/15 20:39:02 [127.0.0.1:53036] Starting election for term 59
+2025/12/15 20:39:02 [127.0.0.1:53036] Become Leader term 59
+2025/12/15 20:39:03 [127.0.0.1:53038] Starting election for term 58
+2025/12/15 20:39:03 [127.0.0.1:53038] Starting election for term 59
+2025/12/15 20:39:03 [127.0.0.1:53038] Become Leader term 59
+2025/12/15 20:39:03 [127.0.0.1:53038] Starting election for term 55
+2025/12/15 20:39:03 [127.0.0.1:53038] Become Leader term 55
+2025/12/15 20:39:04 [127.0.0.1:53036] Starting election for term 60
+2025/12/15 20:39:04 [127.0.0.1:53036] Become Leader term 60
+    workload.go:305: Attempt 6: Failed to read account acc-0 (LastNetErr: <nil>, LastReplyErr: NotLeader)
+2025/12/15 20:39:04 [127.0.0.1:53037] Starting election for term 59
+2025/12/15 20:39:04 [127.0.0.1:53037] Become Leader term 59
+2025/12/15 20:39:04 [127.0.0.1:53038] Starting election for term 59
+2025/12/15 20:39:04 [127.0.0.1:53038] Starting election for term 60
+2025/12/15 20:39:05 [127.0.0.1:53038] Starting election for term 56
+2025/12/15 20:39:05 [127.0.0.1:53038] Become Leader term 56
+2025/12/15 20:39:05 [127.0.0.1:53036] Starting election for term 61
+2025/12/15 20:39:05 [127.0.0.1:53036] Become Leader term 61
+2025/12/15 20:39:05 [127.0.0.1:53038] Starting election for term 61
+2025/12/15 20:39:05 [127.0.0.1:53038] Become Leader term 61
+2025/12/15 20:39:06 [127.0.0.1:53037] Starting election for term 61
+2025/12/15 20:39:06 [127.0.0.1:53037] Become Leader term 61
+2025/12/15 20:39:06 [127.0.0.1:53038] Starting election for term 61
+2025/12/15 20:39:06 [127.0.0.1:53038] Starting election for term 61
+2025/12/15 20:39:06 [127.0.0.1:53038] Starting election for term 57
+2025/12/15 20:39:06 [127.0.0.1:53038] Become Leader term 57
+2025/12/15 20:39:06 [127.0.0.1:53038] Starting election for term 62
+2025/12/15 20:39:06 [127.0.0.1:53038] Become Leader term 62
+2025/12/15 20:39:07 [127.0.0.1:53038] Starting election for term 62
+2025/12/15 20:39:07 [127.0.0.1:53037] Starting election for term 62
+2025/12/15 20:39:07 [127.0.0.1:53037] Become Leader term 62
+2025/12/15 20:39:08 [127.0.0.1:53038] Starting election for term 62
+2025/12/15 20:39:08 [127.0.0.1:53038] Starting election for term 62
+2025/12/15 20:39:08 [127.0.0.1:53038] Starting election for term 63
+2025/12/15 20:39:08 [127.0.0.1:53038] Become Leader term 63
+2025/12/15 20:39:08 [127.0.0.1:53038] Starting election for term 58
+2025/12/15 20:39:08 [127.0.0.1:53038] Become Leader term 58
+2025/12/15 20:39:08 [127.0.0.1:53036] Starting election for term 63
+2025/12/15 20:39:08 [127.0.0.1:53036] Become Leader term 63
+2025/12/15 20:39:09 [127.0.0.1:53037] Starting election for term 63
+2025/12/15 20:39:09 [127.0.0.1:53037] Become Leader term 63
+2025/12/15 20:39:09 [127.0.0.1:53038] Starting election for term 63
+2025/12/15 20:39:09 [127.0.0.1:53038] Starting election for term 64
+2025/12/15 20:39:09 [127.0.0.1:53038] Become Leader term 64
+2025/12/15 20:39:09 [127.0.0.1:53038] Starting election for term 63
+2025/12/15 20:39:09 [127.0.0.1:53038] Starting election for term 59
+2025/12/15 20:39:09 [127.0.0.1:53038] Become Leader term 59
+2025/12/15 20:39:10 [127.0.0.1:53036] Starting election for term 65
+2025/12/15 20:39:10 [127.0.0.1:53036] Become Leader term 65
+2025/12/15 20:39:10 [127.0.0.1:53038] Starting election for term 64
+2025/12/15 20:39:11 [127.0.0.1:53038] Starting election for term 60
+2025/12/15 20:39:11 [127.0.0.1:53038] Become Leader term 60
+2025/12/15 20:39:11 [127.0.0.1:53038] Starting election for term 65
+    workload.go:305: Attempt 7: Failed to read account acc-3 (LastNetErr: <nil>, LastReplyErr: Timeout)
+2025/12/15 20:39:11 [127.0.0.1:53036] Starting election for term 65
+2025/12/15 20:39:11 [127.0.0.1:53038] Starting election for term 66
+2025/12/15 20:39:11 [127.0.0.1:53036] Starting election for term 66
+2025/12/15 20:39:11 [127.0.0.1:53036] Become Leader term 66
+2025/12/15 20:39:12 [127.0.0.1:53037] Starting election for term 65
+2025/12/15 20:39:12 [127.0.0.1:53038] Starting election for term 66
+2025/12/15 20:39:12 [127.0.0.1:53038] Starting election for term 61
+2025/12/15 20:39:12 [127.0.0.1:53038] Become Leader term 61
+2025/12/15 20:39:12 [127.0.0.1:53036] Starting election for term 67
+2025/12/15 20:39:12 [127.0.0.1:53036] Become Leader term 67
+2025/12/15 20:39:12 [127.0.0.1:53038] Starting election for term 66
+2025/12/15 20:39:12 [127.0.0.1:53036] Starting election for term 67
+2025/12/15 20:39:13 [127.0.0.1:53037] Starting election for term 67
+2025/12/15 20:39:13 [127.0.0.1:53037] Become Leader term 67
+2025/12/15 20:39:13 [127.0.0.1:53038] Starting election for term 67
+2025/12/15 20:39:13 [127.0.0.1:53036] Starting election for term 68
+2025/12/15 20:39:13 [127.0.0.1:53036] Become Leader term 68
+2025/12/15 20:39:13 [127.0.0.1:53038] Starting election for term 68
+2025/12/15 20:39:14 [127.0.0.1:53036] Starting election for term 68
+2025/12/15 20:39:14 [127.0.0.1:53036] Become Leader term 68
+2025/12/15 20:39:14 [127.0.0.1:53038] Starting election for term 62
+2025/12/15 20:39:14 [127.0.0.1:53038] Become Leader term 62
+2025/12/15 20:39:14 [127.0.0.1:53038] Starting election for term 68
+    workload.go:332: Invariant Holds: Total Is 1000
+    chaos_test.go:148: Stats: Ok=5, Abort=14, Unknown=0
+    chaos_test.go:158: Exported history to history.json (19 ops)
+    checker.go:16: Running Linearizability Checker on 19 operations...
+    checker.go:118: Linearizability Check PASSED. Verified 19 ops.
+    control.go:145: [Control] Stopped Node 127.0.0.1:53036
+    control.go:145: [Control] Stopped Node 127.0.0.1:53037
+    control.go:145: [Control] Stopped Node 127.0.0.1:53038
+--- PASS: TestChaosBank (90.29s)
+PASS
+ok  	command-line-arguments	90.534s

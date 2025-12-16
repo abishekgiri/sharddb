@@ -1,0 +1,7 @@
+# command-line-arguments [command-line-arguments.test]
+tests/jepsen-lite/snapshot_install_test.go:40:23: undefined: raftrpc.Operation
+tests/jepsen-lite/snapshot_install_test.go:43:4: unknown field RequestId in struct literal of type "sharddb/internal/rpc".ClientRequest
+tests/jepsen-lite/snapshot_install_test.go:79:9: undefined: Workload
+tests/jepsen-lite/snapshot_install_test.go:121:8: undefined: Workload
+FAIL	command-line-arguments [build failed]
+FAIL
